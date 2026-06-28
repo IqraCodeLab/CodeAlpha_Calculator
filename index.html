@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="top-bar">
+    <button id="themeBtn" onclick="toggleTheme()">🌙</button>
+
+    <div class="calculator">
+        <input type="text" name="cal" id="cal" readonly>
+
+        <div class="btn">
+
+
+    <button class="ac-btn" onclick="clearInput()">AC</button>
+    <button class="back-btn" onclick="removeElement()">DEL</button>
+    <button class="operator-btn" onclick="addOperator('%')">%</button>
+    <button class="operator-btn" onclick="addOperator('/')">/</button>
+
+   <button class="normal-btn" onclick="addNumber('7')">7</button>
+   <button class="normal-btn" onclick="addNumber('8')">8</button>
+   <button class="normal-btn" onclick="addNumber('9')">9</button>
+   <button class="operator-btn" onclick="addOperator('*')">x</button>
+
+   <button class="normal-btn" onclick="addNumber('4')">4</button>
+   <button class="normal-btn" onclick="addNumber('5')">5</button>
+   <button class="normal-btn" onclick="addNumber('6')">6</button>
+   <button class="operator-btn" onclick="addOperator('-')">-</button>
+
+   <button class="normal-btn" onclick="addNumber('1')">1</button>
+   <button class="normal-btn" onclick="addNumber('2')">2</button>
+   <button class="normal-btn" onclick="addNumber('3')">3</button>
+   <button class="operator-btn" onclick="addOperator('+')">+</button>
+
+   <button class="normal-btn" onclick="addDot()">.</button>
+   <button class="normal-btn" onclick="addNumber('0')">0</button>
+   <button class="normal-btn" onclick="addNumber('00')">00</button>
+   <button class="equal-btn" onclick="calculateResult()">=</button>
+
+</div>
+</div>
+ </div>
+   <script src="script.js"></script>
+</body>
+</html>
